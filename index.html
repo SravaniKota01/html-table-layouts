@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        table{
+    width:80%;
+    height:500px;
+    margin:auto;
+    margin-bottom:20px;
+    border-collapse:collapse;
+    border:2px solid black;
+}
+
+th, td{
+    border:2px solid black;
+}
+
+h1{
+    text-align:center;
+}
+
+.box{
+    width:50%;
+    height:200px;
+    margin:auto;
+    border-collapse:collapse;
+}
+
+.box td{
+    border:2px solid black;
+}
+    </style>
+</head>
+<body>
+<h1>Layout Table</h1>
+     <table  cellspacing="0px" cellpadding="10px">
+        <tr>
+            <th rowspan="2"></th>
+            <th></th>
+            <th></th>
+            <th></th>
+        </tr>
+        <tr>
+            <!-- <th></th> -->
+            <th></th>
+             <th rowspan="2"></th>
+            <th rowspan="2">
+                <table border="2px" cellspacing="0px" cellpadding="10px" class="box">
+                    <tr>
+                        <td></td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td></td>
+                        <td></td>
+                    </tr>
+                </table>
+            </th>
+        </tr>
+        <tr>
+            <th></th>
+            <th></th>
+             <!-- <th></th> -->
+            <!-- <th></th> -->
+        </tr>
+     </table>
+</body>
+</html>
